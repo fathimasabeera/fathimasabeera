@@ -1,13 +1,15 @@
 <div align="center">
 
-# Hi, I'm Fathima Sabeera 👋
+<img src="assets/cybersecurity-banner.svg" alt="Fathima Sabeera — Cybersecurity Learner" width="100%" />
 
-### Cybersecurity | Networking | Vulnerability Management | Penetration Testing
+<br />
 
-*Learning how to secure systems, strengthen networks, and find vulnerabilities before they can be exploited.*
+### Cybersecurity learner · Curious by nature · Security-minded by choice
 
-![Cybersecurity](https://img.shields.io/badge/FOCUS-CYBERSECURITY-0B132B?style=for-the-badge&labelColor=14B8A6)
-![Learning](https://img.shields.io/badge/MINDSET-CURIOUS%20%26%20CONTINUOUS-0B132B?style=for-the-badge&labelColor=14B8A6)
+<a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-0B132B?style=for-the-badge&labelColor=14B8A6" alt="About me" /></a>
+<a href="#focus-areas"><img src="https://img.shields.io/badge/FOCUS-0B132B?style=for-the-badge&labelColor=14B8A6" alt="Focus areas" /></a>
+<a href="#career-paths-im-exploring"><img src="https://img.shields.io/badge/CAREER-0B132B?style=for-the-badge&labelColor=14B8A6" alt="Career paths" /></a>
+<a href="#education--training"><img src="https://img.shields.io/badge/LEARNING-0B132B?style=for-the-badge&labelColor=14B8A6" alt="Learning" /></a>
 
 </div>
 
@@ -15,48 +17,59 @@
 
 ## About me
 
-I’m an aspiring cybersecurity professional with a growing foundation in **networking**, **system administration**, **vulnerability management**, and **penetration testing**. I enjoy learning how technology works, understanding where security gaps can appear, and exploring practical ways to protect systems and networks.
+I’m **Fathima Sabeera**, an aspiring cybersecurity professional building a strong foundation in how systems and networks work—and how to help protect them. I’m especially interested in the full security journey: understanding infrastructure, spotting weaknesses, assessing risk, and supporting practical remediation.
 
-I’m building my knowledge through cybersecurity training and hands-on practice, with the goal of contributing to security teams that identify risks, improve defenses, and help make digital environments safer.
+My current areas of learning include **networking**, **system administration**, **vulnerability management**, and **ethical penetration testing**. I’m committed to developing these skills through continued study and responsible, hands-on practice.
 
-## Skills and areas of focus
+## Focus areas
 
-| Area | Focus |
-| --- | --- |
-| 🌐 Networking | Network fundamentals and secure network concepts |
-| 🖥️ System administration | Operating system and system management fundamentals |
-| 🛡️ Vulnerability management | Finding, understanding, prioritizing, and helping remediate vulnerabilities |
-| 🔎 Penetration testing | Learning ethical testing methods to assess security weaknesses |
+<div align="center">
+
+| 🌐 Networking | 🖥️ System administration |
+|:---:|:---:|
+| Building knowledge of network fundamentals and secure connectivity | Learning the foundations of managing systems and operating environments |
+
+| 🛡️ Vulnerability management | 🔎 Penetration testing |
+|:---:|:---:|
+| Identifying, understanding, prioritizing, and helping address security weaknesses | Learning ethical assessment techniques to uncover and explain potential weaknesses |
+
+</div>
 
 ## Career paths I’m exploring
 
-- Cybersecurity Analyst
-- SOC Analyst
-- Vulnerability Management Analyst
-- Junior Penetration Tester
-- Network Security Analyst
+I’m working toward opportunities where I can keep learning and contribute to security teams. Roles aligned with my interests include:
 
-## Education and training
+`Cybersecurity Analyst` &nbsp; `SOC Analyst` &nbsp; `Vulnerability Management Analyst`  
+`Junior Penetration Tester` &nbsp; `Network Security Analyst`
 
-🎓 **OCSP** — Offenso Academy
+## Education & training
 
-## What I’m working toward
+<table>
+  <tr>
+    <td>🎓</td>
+    <td><strong>OCSP</strong><br />Offenso Academy</td>
+  </tr>
+</table>
 
-- Strengthening my networking and system administration fundamentals
-- Building a consistent, hands-on cybersecurity learning practice
-- Developing a responsible approach to vulnerability discovery and reporting
-- Growing toward an entry-level role in cybersecurity
+## What I’m building toward
 
-## A note on my approach
+- A stronger foundation in networking and system administration
+- Practical experience with security assessment and vulnerability workflows
+- Clear, responsible communication of security findings
+- A career contributing to safer systems and networks
 
-I believe strong security starts with curiosity, careful investigation, and a willingness to keep learning. My goal is to build practical skills while approaching cybersecurity ethically and responsibly.
+## My approach
+
+> Stay curious. Verify carefully. Learn continuously. Use security skills responsibly.
+
+I believe good security work combines technical learning with patience, clear thinking, and respect for the systems and people being protected.
 
 ---
 
 <div align="center">
 
-### Thanks for stopping by!
+### Thanks for visiting my profile 👋
 
-*Always learning. Always improving. Always security-minded.*
+**Always learning. Always improving. Always security-minded.**
 
 </div>
