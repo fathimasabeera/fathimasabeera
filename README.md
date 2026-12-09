@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="assets/cybersecurity-banner.svg" alt="Fathima Sabeera — Cybersecurity Learner" width="100%" />
-
-<br />
-
 ### Cybersecurity learner · Curious by nature · Security-minded by choice
 
 <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-0B132B?style=for-the-badge&labelColor=14B8A6" alt="About me" /></a>
