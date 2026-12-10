@@ -100,6 +100,13 @@ fathima@sabeera:~$ ./arsenal --describe
 
 <div align="center">
 
+<!-- TODO: if this badge doesn't load, copy the badge code from your TryHackMe profile (Badge section) -->
+<a href="https://tryhackme.com/p/YOUR_TRYHACKME_USERNAME">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/YOUR_TRYHACKME_USERNAME.png" alt="TryHackMe Badge" />
+</a>
+
+<br><br>
+
 [![TryHackMe](https://img.shields.io/badge/-TryHackMe-00FF41?style=for-the-badge&logo=tryhackme&logoColor=black)](https://tryhackme.com/p/YOUR_TRYHACKME_USERNAME)
 
 </div>
@@ -119,11 +126,64 @@ fathima@sabeera:~$ status --current
 
 ---
 
+## `~$ git log --stats`
+
+<div align="center">
+
+<!-- TODO: replace YOUR_GITHUB_USERNAME in all three images below -->
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&ring_color=00FF41&text_color=C9D1D9" alt="GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" alt="Top Languages" height="170" />
+
+<br><br>
+
+<name: Generate Snake Animation
+
+on:
+  # runs every 12 hours
+  schedule:
+    - cron: "0 */12 * * *"
+  # lets you run it manually from the Actions tab
+  workflow_dispatch:
+  # runs on every push to main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake from contribution graph
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=lime
+
+      - name: Push to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" alt="Contribution snake" />
+
+</div>
+
+---
+
 ## `~$ ./contact --connect`
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/fathima-sabeera-05550721b)
+[![Email](https://img.shields.io/badge/-Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:sabeeranazeer@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/-TryHackMe-00FF41?style=for-the-badge&logo=tryhackme&logoColor=black)](https://tryhackme.com/p/YOUR_TRYHACKME_USERNAME)
 
 </div>
