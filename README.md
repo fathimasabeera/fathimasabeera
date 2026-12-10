@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0A3D14&height=200&section=header&text=Fathima%20Sabeera&fontSize=46&fontColor=00FF41&animation=twinkling&fontAlignY=38&desc=Cybersecurity%20%7C%20Purple%20Team%20%7C%20SOC%20%7C%20DFIR&descSize=18&descAlignY=60&descColor=C9D1D9" width="100%" alt="Fathima Sabeera banner" />
+
 <a href="https://www.linkedin.com/in/fathima-sabeera-05550721b">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1200&color=00FF41&background=00000000&center=true&vCenter=true&width=820&height=70&lines=%3E+whoami%3A+Fathima+Sabeera;%3E+Purple+Team+%7C+SOC+%7C+DFIR+%7C+Pentesting;%3E+Think+like+an+attacker.+Defend+like+an+analyst.;%3E+Breaking+things+to+understand+them." alt="Typing SVG" />
 </a>
@@ -136,43 +138,7 @@ fathima@sabeera:~$ status --current
 
 <br><br>
 
-<name: Generate Snake Animation
-
-on:
-  # runs every 12 hours
-  schedule:
-    - cron: "0 */12 * * *"
-  # lets you run it manually from the Actions tab
-  workflow_dispatch:
-  # runs on every push to main
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Generate snake from contribution graph
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=lime
-
-      - name: Push to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}>
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" alt="Contribution snake" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" alt="Contribution Graph" width="100%" />
 
 </div>
 
@@ -195,5 +161,7 @@ jobs:
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=00FF41&background=00000000&center=true&vCenter=true&width=700&height=40&lines=echo+%22Stay+curious.+Stay+ethical.+Stay+dangerous.%22;sudo+apt+install+knowledge;exit+0" alt="Footer typing" />
 
 <sub>⚠️ All testing is done only in legal labs and authorized environments.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0A3D14&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
